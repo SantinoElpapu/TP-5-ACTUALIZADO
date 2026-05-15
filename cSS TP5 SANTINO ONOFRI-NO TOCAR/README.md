@@ -6,3 +6,4 @@
 (1)-Si uno pone li:first-child a secas, este afectara a la segunda lista que tengas si o si ya que al solo poner li estaria afectando de manera global todos los items, para solucionarlo y que solo se resalte la primera, agregue un id en el primer item de mi lista "habilidades" y modifique sus valores correctamente. Logrando no pisar a mi otra lista.
 (2)-Object-fit contain ajusta la imagen completa en el contenedor, mientras que cover cubre todo el espacio del contenedor, ajustando o agrandando mas su tamaño para abarcar completamente.
 (3)- El valor de border radius para que una imagen sea circular es el doble del ancho y alto puesto, por ejemplo: widht:200; height:200; border-radius:400px. De esta forma al duplicar o realizar su sumatoria 200+200 nos dara que para que sea circular debe tener su doble.
+(4)-usar hover sobre el article te da control global sobre el bloque y hace que la interacción sea más intuitiva y elegante.
